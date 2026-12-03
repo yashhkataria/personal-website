@@ -3,6 +3,15 @@ import ProjectsCard from './ProjectsCard'
 
 const PROJECTS = [
     {
+        id: 5,
+        imageUrl: '/images/projects/6.jpg',
+        title: 'CanaryGuard',
+        description: 'A self-healing canary deployment controller for Kubernetes, written in Go. It shifts traffic in steps, judges each step on Prometheus metrics, and rolls back bad releases in 20 seconds.',
+        gitUrl: "https://github.com/yashhkataria/canary-controller",
+        previewUrl: "/projects/canaryguard-report.pdf"
+    },
+
+    {
         id: 1,
         imageUrl: '/images/projects/1.jpg',
         title: 'Techniche Website',

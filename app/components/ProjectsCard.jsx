@@ -9,7 +9,7 @@ const ProjectsCard = ({ imgUrl, title, description, gitUrl, previewUrl }) => {
                         md:h-72 
                         rounded-t-xl 
                         relative group" 
-            style={{ background: `url(${imgUrl})`, backgroundSize: "cover" }}
+            style={{ background: `url(${imgUrl})`, backgroundSize: "cover", backgroundPosition: "center" }}
         >
             <div className='overlay 
                             items-center 
