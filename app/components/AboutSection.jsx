@@ -11,11 +11,13 @@ const TAB_DATA = [
         content: (
             <ul className='list-disc pl-2'>
                 <li><b>Programming Languages - </b>Golang, Java, C/C++, Python</li>
-                <li><b>Backend Development - </b>Spring Boot, Node.js, GraphQL</li>
-                <li><b>Database Management - </b>MySQL, MongoDB, ArangoDB</li>
-                <li><b>Observability & Monitoring - </b>Grafana, Datadog</li>
-                <li><b>Infrastructure - </b>AWS, Linux, Bash</li>
-                <li><b>Developer Tools - </b>Git, GitHub, Figma</li>
+                <li><b>Backend Development - </b>REST, gRPC, Spring Boot, Node.js</li>
+                <li><b>Databases & Caching - </b>MySQL, MongoDB, ArangoDB, Redis</li>
+                <li><b>Observability & Monitoring - </b>Prometheus, Grafana, Datadog</li>
+                <li><b>Infrastructure - </b>Kubernetes, Docker, AWS</li>
+                <li><b>Developer Tools - </b>Git, GitHub, GitHub Actions, Kafka</li>
+                <li><b>AI Tools - </b>Claude Code, GitHub Copilot, Cursor</li>
+                <li><b>Methodologies - </b>Agile, Behaviour Driven Development (BDD)</li>
             </ul>
         )
     },
